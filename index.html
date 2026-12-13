@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>GBHS Badin | Boys Higher Secondary School</title>
+<style>
+:root{--navy:#10243a;--blue:#173f65;--gold:#d5a84b;--paper:#f4f7fa;--ink:#1c2936;--muted:#657587;--white:#fff}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;font-family:Inter,Arial,sans-serif;color:var(--ink);background:var(--paper);line-height:1.6}
+header{background:linear-gradient(120deg,#0b1e31,#1c527a);color:white;padding:18px max(5vw,20px) 54px}
+nav{display:flex;align-items:center;justify-content:space-between;gap:20px;flex-wrap:wrap;max-width:1180px;margin:auto}
+.brand{display:flex;align-items:center;gap:12px;font-weight:800;letter-spacing:.3px}.crest{width:48px;height:48px;border:2px solid var(--gold);border-radius:50%;display:grid;place-items:center;color:var(--gold);font-size:22px}
+nav a{color:#eaf2f8;text-decoration:none;margin:0 8px;font-size:14px}nav a:hover{color:var(--gold)}
+.hero{max-width:1180px;margin:65px auto 0;display:grid;grid-template-columns:1.4fr .8fr;gap:35px;align-items:center}
+.eyebrow{color:#f1cc78;text-transform:uppercase;letter-spacing:2px;font-size:12px;font-weight:700}
+h1{font-size:clamp(36px,5vw,60px);line-height:1.08;margin:12px 0}.hero p{max-width:650px;color:#d9e4ed;font-size:17px}
+.hero-card{background:#ffffff12;border:1px solid #ffffff35;border-radius:18px;padding:25px;backdrop-filter:blur(5px)}
+.hero-card strong{display:block;font-size:38px;color:#f1cc78}.hero-card span{color:#e3edf5}
+.btn{display:inline-block;border:0;border-radius:8px;padding:11px 17px;background:var(--gold);color:#172638;font-weight:700;text-decoration:none;cursor:pointer}
+main{max-width:1180px;margin:auto;padding:0 22px 60px}.section{padding:52px 0 8px}.section-head{display:flex;justify-content:space-between;align-items:end;gap:20px;margin-bottom:22px}.section h2{font-size:29px;color:var(--navy);margin:0}.section-head p{color:var(--muted);margin:4px 0}
+.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}.card{background:white;border:1px solid #e4eaf0;border-radius:13px;padding:19px;box-shadow:0 5px 18px #10243a08}
+.card h3{margin:0 0 6px;color:var(--blue)}.muted{color:var(--muted);font-size:14px}.pill{display:inline-block;background:#edf3f8;color:#244a68;border-radius:30px;padding:4px 10px;font-size:12px;font-weight:700;margin:3px}
+.list{display:grid;grid-template-columns:repeat(4,1fr);gap:10px}.section-tile{background:white;border:1px solid #e3eaf0;border-radius:10px;padding:14px}.section-tile b{display:block;color:var(--blue)}
+.people{display:grid;grid-template-columns:repeat(4,1fr);gap:15px}.person{background:white;border-radius:13px;overflow:hidden;border:1px solid #e4eaf0}.person img{width:100%;height:175px;object-fit:cover;background:#e7edf2}.person div{padding:12px}.person h3{margin:0;font-size:16px}.person p{margin:2px 0;color:var(--muted);font-size:13px}
+.notice{border-left:4px solid var(--gold);background:white;padding:15px 18px;border-radius:8px;margin:10px 0}.table-wrap{overflow-x:auto;background:white;border-radius:12px;border:1px solid #e3eaf0}
+table{border-collapse:collapse;width:100%;min-width:600px}th,td{text-align:left;padding:12px 14px;border-bottom:1px solid #edf0f3;font-size:14px}th{background:#edf3f8;color:var(--navy)}
+footer{background:#0b1e31;color:#d8e2eb;padding:30px 22px;text-align:center}footer b{color:#f1cc78}
+#admin{display:none;background:#fff;border:1px solid #dce5ed;border-radius:14px;padding:20px;margin:40px 0}
+input,select,textarea{width:100%;padding:10px;border:1px solid #cbd6df;border-radius:7px;font:inherit;margin:5px 0 12px}label{font-size:13px;font-weight:700;color:#30475b}.formgrid{display:grid;grid-template-columns:1fr 1fr;gap:12px}.admin-actions{display:flex;gap:8px;flex-wrap:wrap}.small{font-size:12px;color:var(--muted)}
+@media(max-width:800px){.hero{grid-template-columns:1fr;margin-top:40px}.grid{grid-template-columns:1fr 1fr}.people{grid-template-columns:1fr 1fr}.list{grid-template-columns:1fr 1fr}nav div:last-child{width:100%}}
+@media(max-width:520px){.grid,.people,.list,.formgrid{grid-template-columns:1fr}.section-head{display:block}.hero{margin-top:25px}}
+</style>
+</head>
+<body>
+<header>
+<nav><div class="brand"><div class="crest">GB</div><div>GBHS BADIN<br><small style="font-weight:400;color:#d8e5ef">Boys Higher Secondary School</small></div></div>
+<div><a href="#about">About</a><a href="#sections">Classes</a><a href="#staff">Staff</a><a href="#exams">Exams & Results</a><a href="#admission">Admissions</a><a href="#rules">Rules</a></div></nav>
+<div class="hero"><div><div class="eyebrow">Learning • Character • Excellence</div><h1>Welcome to<br>GBHS Badin</h1><p>A learning community for boys from Class 6 to Matric. Explore our classes, school team, examination updates, admissions and important announcements.</p><a class="btn" href="#admission">Admission information</a></div>
+<div class="hero-card"><strong>06–10</strong><span>Classes from Six to Matric</span><hr style="border-color:#ffffff30;margin:18px 0"><strong id="heroNoticeCount">0</strong><span>School announcements</span></div></div>
+</header>
+<main>
+<section class="section" id="about"><div class="section-head"><div><h2>About Our School</h2><p>Building knowledge, confidence and responsible citizens.</p></div></div><div class="card"><p>GBHS Badin is a boys' school serving students from Class 6 through Matric. This website is the school's information hub for class sections, school staff, prefects, examination schedules, results, admissions and school rules.</p><p class="muted">Official school contact details can be added by the school administration.</p></div></section>
+<section class="section" id="sections"><div class="section-head"><div><h2>Classes & Sections</h2><p>Choose a class to see its sections and monitor.</p></div></div><div id="sectionList" class="list"></div></section>
+<section class="section" id="staff"><div class="section-head"><div><h2>School Leadership & Staff</h2><p>Meet the people who support teaching and school operations.</p></div></div><div id="staffList" class="people"></div></section>
+<section class="section" id="prefects"><div class="section-head"><div><h2>Prefect Team</h2><p>Student leadership and responsibility.</p></div></div><div id="prefectList" class="people"></div></section>
+<section class="section" id="exams"><div class="section-head"><div><h2>Examinations & Results</h2><p>Schedules and results published by the school.</p></div></div><div id="examList"></div><h3 style="color:var(--blue);margin-top:25px">Published Results</h3><div id="resultList"></div></section>
+<section class="section" id="admission"><div class="section-head"><div><h2>Admissions</h2><p>Admission opening and closing dates.</p></div></div><div id="admissionInfo" class="card"></div></section>
+<section class="section" id="rules"><div class="section-head"><div><h2>School Rules</h2><p>Our expectations for every student.</p></div></div><div id="rulesList" class="grid"></div></section>
+<section class="section" id="announcements"><div class="section-head"><div><h2>Latest Announcements</h2><p>Notices from the school administration.</p></div></div><div id="noticeList"></div></section>
+<section id="admin"><h2>Website Admin Panel</h2><p class="small">Demo editing panel. Changes are saved only in this browser on this device. It is not a secure shared school admin system.</p>
+<div class="formgrid"><div><label>Section / class</label><select id="className"><option>Matric</option><option>Ninth</option><option>Eight</option><option>Seven</option><option>Six</option></select></div><div><label>Section colour/name</label><input id="sectionName" placeholder="e.g. Brown"></div><div><label>Monitor name</label><input id="monitorName" placeholder="Student name"></div><div><label>Monitor photo</label><input id="monitorPhoto" type="file" accept="image/*"></div></div>
+<button class="btn" onclick="addSection()">Add / update section</button><hr>
+<h3>Staff / Prefect profile</h3><div class="formgrid"><div><label>Person name</label><input id="personName" placeholder="Full name"></div><div><label>Role</label><input id="personRole" placeholder="Principal, Teacher, Head Boy..."></div><div><label>Group</label><select id="personGroup"><option value="staff">School Staff</option><option value="prefect">Prefect Team</option></select></div><div><label>Photo</label><input id="personPhoto" type="file" accept="image/*"></div></div><button class="btn" onclick="addPerson()">Add person</button><hr>
+<h3>Exams & Results</h3><div class="formgrid"><div><label>Exam title</label><input id="examTitle" placeholder="First Midterm"></div><div><label>Classes</label><input id="examClasses" placeholder="Class 6–8"></div><div><label>Exam date / range</label><input id="examDate" placeholder="Add date"></div><div><label>Exam status</label><select id="examStatus"><option>Scheduled</option><option>Completed</option></select></div></div><button class="btn" onclick="addExam()">Add exam</button>
+<div class="formgrid" style="margin-top:12px"><div><label>Result title</label><input id="resultTitle" placeholder="Class 9 Midterm Result"></div><div><label>Result details / link</label><input id="resultDetails" placeholder="Published / result link"></div></div><button class="btn" onclick="addResult()">Add result</button><hr>
+<h3>Admissions, rules & announcements</h3><div class="formgrid"><div><label>Admission opening date</label><input id="openDate" placeholder="e.g. 1 June 2027"></div><div><label>Admission closing date</label><input id="closeDate" placeholder="e.g. 30 June 2027"></div></div><button class="btn" onclick="saveAdmission()">Save admission dates</button>
+<div class="formgrid" style="margin-top:12px"><div><label>School rule (one at a time)</label><input id="ruleText" placeholder="Attend school regularly"></div><div><label>Announcement</label><input id="noticeText" placeholder="Write a school notice"></div></div><div class="admin-actions"><button class="btn" onclick="addRule()">Add rule</button><button class="btn" onclick="addNotice()">Publish notice</button><button class="btn" onclick="exportData()">Export backup</button><button class="btn" onclick="document.getElementById('importFile').click()">Import backup</button><input id="importFile" type="file" accept="application/json" style="display:none" onchange="importData(event)"></div>
+</section>
+<div style="text-align:center;padding:25px"><button class="btn" onclick="toggleAdmin()">Open website admin panel</button></div>
+</main><footer><b>GBHS Badin</b><br>Boys Higher Secondary School • Badin, Sindh, Pakistan<br><span class="small">School information website</span></footer>
+<script>
+const defaults={
+ sections:[
+ ...["Brown","Yellow","Red","Pink","Green"].map(n=>({cls:"Matric",name:n,monitor:"Monitor details to be added"})),
+ ...["Brown","Yellow","Red","Pink","Green"].map(n=>({cls:"Ninth",name:n,monitor:"Monitor details to be added"})),
+ ...["Brown","Yellow","Pink","Green"].map(n=>({cls:"Eight",name:n,monitor:"Monitor details to be added"})),
+ ...["Brown","Yellow","Red","Pink","Green"].map(n=>({cls:"Seven",name:n,monitor:"Monitor details to be added"})),
+ ...["Brown","Yellow","Red","Pink","Green"].map(n=>({cls:"Six",name:n,monitor:"Monitor details to be added"}))],
+ staff:["Principal","FA Admin","Office Admin","Clerk","Lab Admin","Teacher","Madam"].map(role=>({name:"Name to be added",role,photo:""})),
+ prefects:[{name:"Head Boy details to be added",role:"Head Boy",photo:""},{name:"Prefect details to be added",role:"School Prefect",photo:""}],
+ exams:[{title:"First Midterm",classes:"Class 6–8",date:"Date to be announced",status:"Scheduled"},{title:"Second Annual",classes:"Class 6–8",date:"Date to be announced",status:"Scheduled"},{title:"Third Midterm",classes:"Class 9–10",date:"Date to be announced",status:"Scheduled"},{title:"Fourth Board Examination",classes:"Class 9–10",date:"As announced by the board",status:"Scheduled"}],
+ results:[],admission:{open:"To be announced",close:"To be announced"},
+ rules:["Attend school regularly and arrive on time.","Wear the approved school uniform.","Respect teachers, staff and fellow students.","Keep classrooms and school grounds clean.","Follow examination rules and school instructions."],
+ notices:[]
+};
+let data;try{data=JSON.parse(localStorage.getItem("gbhsData"))||defaults}catch(e){data=defaults}
+function save(){localStorage.setItem("gbhsData",JSON.stringify(data));render()}
+function esc(s){return String(s??"").replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]))}
+function photo(p){return p||"data:image/svg+xml,"+encodeURIComponent('<svg xmlns="http://www.w3.org/2000/svg" width="400" height="250"><rect width="100%" height="100%" fill="#e7edf2"/><text x="50%" y="50%" font-size="22" text-anchor="middle" fill="#60758a" font-family="Arial">Photo to be added</text></svg>')}
+function render(){
+ document.getElementById("sectionList").innerHTML=data.sections.map(s=>`<div class="section-tile"><b>${esc(s.cls)} ${esc(s.name)}</b><span class="muted">Monitor: ${esc(s.monitor)}</span></div>`).join("");
+ const people=(arr)=>arr.map(p=>`<div class="person"><img src="${photo(p.photo)}" alt="Profile photo"><div><h3>${esc(p.name)}</h3><p>${esc(p.role)}</p></div></div>`).join("");
+ document.getElementById("staffList").innerHTML=people(data.staff);document.getElementById("prefectList").innerHTML=people(data.prefects);
+ document.getElementById("examList").innerHTML=data.exams.map(e=>`<div class="notice"><b>${esc(e.title)}</b> <span class="pill">${esc(e.status)}</span><div class="muted">${esc(e.classes)} • ${esc(e.date)}</div></div>`).join("")||'<p class="muted">No exams added.</p>';
+ document.getElementById("resultList").innerHTML=data.results.map(r=>`<div class="notice"><b>${esc(r.title)}</b><div class="muted">${esc(r.details)}</div></div>`).join("")||'<p class="muted">Results will appear here when published.</p>';
+ document.getElementById("admissionInfo").innerHTML=`<div class="grid"><div><span class="muted">Admissions open</span><h3>${esc(data.admission.open)}</h3></div><div><span class="muted">Admissions close</span><h3>${esc(data.admission.close)}</h3></div></div>`;
+ document.getElementById("rulesList").innerHTML=data.rules.map((r,i)=>`<div class="card"><b>${i+1}.</b> ${esc(r)}</div>`).join("");
+ document.getElementById("noticeList").innerHTML=data.notices.map(n=>`<div class="notice">${esc(n)}</div>`).join("")||'<p class="muted">No new announcements.</p>';
+ document.getElementById("heroNoticeCount").textContent=data.notices.length;
+}
+function toggleAdmin(){let a=document.getElementById("admin");a.style.display=a.style.display==="block"?"none":"block";if(a.style.display==="block")a.scrollIntoView({behavior:"smooth"})}
+function fileData(id){return new Promise(resolve=>{let f=document.getElementById(id).files[0];if(!f)return resolve("");let r=new FileReader();r.onload=()=>resolve(r.result);r.readAsDataURL(f)})}
+async function addSection(){let cls=className.value,name=sectionName.value.trim();if(!name)return alert("Section name likhein.");let p=await fileData("monitorPhoto");let i=data.sections.findIndex(s=>s.cls===cls&&s.name.toLowerCase()===name.toLowerCase());let obj={cls,name,monitor:monitorName.value.trim()||"Monitor details to be added",photo:p};if(i>=0)data.sections[i]=obj;else data.sections.push(obj);save();sectionName.value=monitorName.value="";monitorPhoto.value=""}
+async function addPerson(){if(!personName.value.trim()||!personRole.value.trim())return alert("Name aur role likhein.");let obj={name:personName.value.trim(),role:personRole.value.trim(),photo:await fileData("personPhoto")};(personGroup.value==="staff"?data.staff:data.prefects).push(obj);save();personName.value=personRole.value="";personPhoto.value=""}
+function addExam(){if(!examTitle.value.trim())return alert("Exam title likhein.");data.exams.push({title:examTitle.value,classes:examClasses.value,date:examDate.value,status:examStatus.value});save();examTitle.value=examClasses.value=examDate.value=""}
+function addResult(){if(!resultTitle.value.trim())return alert("Result title likhein.");data.results.push({title:resultTitle.value,details:resultDetails.value});save();resultTitle.value=resultDetails.value=""}
+function saveAdmission(){data.admission={open:openDate.value||"To be announced",close:closeDate.value||"To be announced"};save()}
+function addRule(){if(ruleText.value.trim()){data.rules.push(ruleText.value.trim());ruleText.value="";save()}}
+function addNotice(){if(noticeText.value.trim()){data.notices.unshift(noticeText.value.trim());noticeText.value="";save()}}
+function exportData(){let b=new Blob([JSON.stringify(data,null,2)],{type:"application/json"}),a=document.createElement("a");a.href=URL.createObjectURL(b);a.download="gbhs-badin-backup.json";a.click();URL.revokeObjectURL(a.href)}
+function importData(e){let f=e.target.files[0];if(!f)return;let r=new FileReader();r.onload=()=>{try{data=JSON.parse(r.result);save();alert("Backup imported.")}catch(x){alert("Invalid backup file.")}};r.readAsText(f)}
+render();
+</script></body></html>
